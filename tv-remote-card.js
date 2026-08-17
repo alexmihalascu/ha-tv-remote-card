@@ -1,4 +1,4 @@
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 const APP_NAMES = {
   "com.google.android.apps.tv.launcherx": "Google TV",
@@ -65,7 +65,7 @@ class TvRemoteCard extends HTMLElement {
       .up{grid-column:2;grid-row:1}.left{grid-column:1;grid-row:2}.ok{grid-column:2;grid-row:2}.right{grid-column:3;grid-row:2}.down{grid-column:2;grid-row:3}
       .row{justify-content:center;gap:9px;margin-bottom:9px}.rbtn{flex:1;border:0;border-radius:14px;padding:11px 6px;background:color-mix(in srgb,var(--secondary-text-color) 9%,transparent);color:var(--primary-text-color);font-weight:700;cursor:pointer;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:3px}.rbtn:active{transform:scale(.95)}.rbtn ha-icon{--mdc-icon-size:20px}
     </style><ha-card>
-      <div class="head"><div class="title"><ha-icon icon="mdi:google-tv"></ha-icon><div><strong>${this.config.name}</strong><small>${this.config.room}</small></div></div>
+      <div class="head"><div class="title"><ha-icon icon="mdi:remote-tv"></ha-icon><div><strong>${this.config.name}</strong><small>${this.config.room}</small></div></div>
         <div style="display:flex;align-items:center;gap:8px">
           <div class="status"><i></i>${label}</div>
           <button class="pwr" data-pwr="1"><ha-icon icon="mdi:power" style="--mdc-icon-size:18px"></ha-icon></button>
