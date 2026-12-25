@@ -4,6 +4,8 @@ Animated Home Assistant Lovelace card that behaves like a real Google TV /
 Android TV remote: a D-pad, back/home/mute, volume, and a "now playing" strip
 showing the current app and media (title + artwork) when the screen is on.
 
+![TV remote card with D-pad and now playing strip, with demo data](screenshot.png)
+
 ## Installation
 
 Add this repository to HACS as a custom **Dashboard** repository and install it.
